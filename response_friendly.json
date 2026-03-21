@@ -1,0 +1,5 @@
+{
+  "question": "Merhaba! 😊 İşte print() hakkında biraz detaylı bir açıklama vereyim: Print() Python'da, yazdırmak için kullanılan bir fonksiyonudur. Kodunuzda print() ile yazdırmanız gereken herhangi bir değeri veya ifadeyi parantez içine alarak kullanabilirsiniz. Örneğin:\n```python\nprint(\"Merhaba Dünya!\") 💡\n```\nBu şekilde, \"Merhaba Dünya!\" ifadesini ekrana yazdırmaktan hata yok! 🚀\n\nArtık sence... Ne kadar farklı bir ifade veya değer print() fonksiyonuna verebilirsiniz? 🧐👉",
+  "hint_level": 0,
+  "ai_available": true
+}
