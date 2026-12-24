@@ -8,13 +8,13 @@
 
 ---
 
-[![GitHub License](https://img.shields.io/github/license/username/repo?style=for-the-badge)](LICENSE)
+[![GitHub License](https://img.shields.io/github/license/dildasoftware/AI-Powered-Code-Review-Assistant?style=for-the-badge)](LICENSE)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 
-[**Explore Docs »**](http://localhost:8000/docs) · [**Report Bug »**](https://github.com/username/repo/issues) · [**Request Feature »**](https://github.com/username/repo/issues)
+[**Report Bug »**](https://github.com/dildasoftware/AI-Powered-Code-Review-Assistant/issues) · [**Request Feature »**](https://github.com/dildasoftware/AI-Powered-Code-Review-Assistant/issues)
 
 </div>
 
@@ -75,8 +75,8 @@ graph TD
 ### Docker setup (Recommended)
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/codereview-ai.git
-cd codereview-ai
+git clone https://github.com/dildasoftware/AI-Powered-Code-Review-Assistant.git
+cd AI-Powered-Code-Review-Assistant
 
 # Set environment variables
 cp .env.example .env
